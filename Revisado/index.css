@@ -553,92 +553,7 @@ body {
     color: var(--text-color2);
     font-size: 20px;
     text-align: justify;
-}
 
-/* Estilização do Formulário de Compra */
-.checkout_container {
-    background-color: var(--primary-color);
-    padding: 30px;
-    border-radius: 10px;
-    margin-top: 40px;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
-    color: var(--text-color1);
-    max-width: 500px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.checkout_titulo {
-    font-family: var(--font_1_fredericka);
-    color: var(--secondary-color);
-    font-size: 32px;
-    margin-bottom: 25px;
-    text-align: center;
-}
-
-.form_grupo {
-    margin-bottom: 15px;
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-}
-
-.form_grupo label {
-    font-size: 14px;
-    margin-bottom: 5px;
-    font-family: sans-serif;
-    color: var(--secondary-color);
-}
-
-.form_grupo input,
-.form_grupo select {
-    padding: 12px;
-    border-radius: 5px;
-    border: 1px solid #444;
-    background-color: #333;
-    color: white;
-    font-size: 16px;
-}
-
-.form_linha {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-}
-
-.btn_finalizar {
-    width: 100%;
-    background-color: var(--secondary-color);
-    color: var(--primary-color);
-    border: none;
-    padding: 15px;
-    font-size: 20px;
-    font-family: var(--font_1_fredericka);
-    font-weight: bold;
-    border-radius: 5px;
-    cursor: pointer;
-    margin-top: 20px;
-    transition: transform 0.2s, background 0.3s;
-}
-
-.btn_finalizar:hover {
-    background-color: white;
-    transform: scale(1.02);
-}
-
-.seguranca_texto {
-    font-size: 12px;
-    margin-top: 15px;
-    opacity: 0.7;
-    text-align: center;
-}
-
-/* Ajuste responsivo para o form */
-@media (max-width: 768px) {
-    .checkout_container {
-        padding: 20px;
-        width: 100% !important;
-    }
 }
 
 /* =========================================
@@ -751,7 +666,6 @@ body {
         height: auto;
         border-radius: 10px;
     }
-
     .bloco_titulo {
         width: 100% !important;
     }
